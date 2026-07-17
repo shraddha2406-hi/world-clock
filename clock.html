@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+<link rel="stylesheet" href="style.css">
+
+<title>World Clock</title>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+
+<a class="navbar-brand" href="index.html">Home</a>
+
+<div class="collapse navbar-collapse">
+
+<ul class="navbar-nav mr-auto">
+
+<li class="nav-item active">
+<a class="nav-link" href="clock.html">World Clock</a>
+</li>
+
+<li class="nav-item dropdown">
+
+<a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">
+Different Countries
+</a>
+
+<div class="dropdown-menu">
+
+<a class="dropdown-item" href="#" onclick="changeCountry('Asia/Kolkata','India')">India</a>
+
+<a class="dropdown-item" href="#" onclick="changeCountry('Europe/London','United Kingdom')">United Kingdom</a>
+
+<a class="dropdown-item" href="#" onclick="changeCountry('America/New_York','USA')">USA</a>
+
+<a class="dropdown-item" href="#" onclick="changeCountry('Asia/Tokyo','Japan')">Japan</a>
+
+<a class="dropdown-item" href="#" onclick="changeCountry('Australia/Sydney','Australia')">Australia</a>
+
+</div>
+
+</li>
+
+</ul>
+
+</div>
+
+</nav>
+
+<div class="container my-4">
+
+<div class="jumbotron">
+
+<h1 class="display-4">
+Current Time is:
+<span id="time"></span>
+</h1>
+
+<p id="countryInfo">
+This is the current time of India.
+</p>
+
+<hr class="my-4">
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
